@@ -1,0 +1,7 @@
+node_modules/
+frontend/admin/node_modules/
+backend/node_modules/
+*.log
+.env
+.env.test
+scripts/output-files/
